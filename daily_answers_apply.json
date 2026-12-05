@@ -14006,5 +14006,175 @@
         "explanation": "良好的生成式 AI 導入規劃包含需求分析、技術評估、試點執行與持續監控調整，確保落地價值與風險控管。",
         "number": 824,
         "date": "2026-12-03"
+    },
+    {
+        "question": "在2025年，No Code / Low Code平台最重要的基本概念是什麼？",
+        "options": [
+            "只能用於簡單數據輸入，無法整合外部API",
+            "僅支援靜態報告生成，不具備互動功能",
+            "依靠自然語言提示快速構建AI應用，結合工作流程自動化",
+            "完全依賴專業工程師編寫代碼開發AI系統"
+        ],
+        "correct_answer_index": 2,
+        "correct_answer_letter": "C",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "No Code / Low Code 的基本概念",
+        "concept": "AI-native 平台",
+        "explanation": "2025年No Code / Low Code平台已發展成基於自然語言提示快速構建AI應用，並整合工作流程自動化，提升了開發速度與易用性。",
+        "number": 825,
+        "date": "2026-12-05"
+    },
+    {
+        "question": "以下何者非典型的No Code / Low Code優勢？",
+        "options": [
+            "讓非技術用戶能使用視覺化界面快速建立AI應用",
+            "降低原始開發成本和縮短原型開發時間",
+            "允許工程師輕鬆擴展平台以符合複雜需求",
+            "確保完美擴展性與無限制定制功能"
+        ],
+        "correct_answer_index": 3,
+        "correct_answer_letter": "D",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "No Code / Low Code 的優勢與限制",
+        "concept": "平台可擴展性限制",
+        "explanation": "No Code / Low Code工具雖便捷，但通常存在擴展性和自訂性限制，無法保證無限制的功能定制，故選項C為非。",
+        "number": 826,
+        "date": "2026-12-05"
+    },
+    {
+        "question": "請判斷：2025年生成式AI的主要應用領域包括內容創作、客戶支持和企業搜索。",
+        "options": [
+            "正確，這些是企業和用戶常用的主流應用域",
+            "錯誤，生成式AI主要用於科學計算和硬件控制",
+            "正確，但不包括任何與軟體開發相關領域",
+            "錯誤，生成式AI僅限於圖像和音頻生成"
+        ],
+        "correct_answer_index": 0,
+        "correct_answer_letter": "A",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "生成式 AI 應用領域與常見工具",
+        "concept": "應用領域分類",
+        "explanation": "2025年生成式AI主要應用於內容創作（寫作、摘要）、客戶支持（聊天機器人）、企業搜索和軟體開發等，是廣泛採用的領域。",
+        "number": 827,
+        "date": "2026-12-05"
+    },
+    {
+        "question": "何者描述了No Code 與 Low Code平台間的差異？",
+        "options": [
+            "No Code平台只能用於移動應用，Low Code僅限桌面程式開發",
+            "No Code不需要撰寫程式，Low Code允許部分自訂程式碼擴展",
+            "Low Code完全無需程式開發，No Code則需核心程式碼編寫",
+            "No Code專為開發人員設計，Low Code專為業務用戶設計"
+        ],
+        "correct_answer_index": 1,
+        "correct_answer_letter": "B",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "No Code / Low Code 的基本概念",
+        "concept": "No Code vs Low Code",
+        "explanation": "No Code平台不需撰寫任何程式碼，Low Code則提供可視化環境並允許開發者用有限的程式碼去擴展功能。",
+        "number": 828,
+        "date": "2026-12-05"
+    },
+    {
+        "question": "在生成式AI工具中，下列哪項工具最適合用於圖像創作？",
+        "options": [
+            "RAG檢索增強型生成系統",
+            "基於規則的專家系統",
+            "基於大型語言模型的ChatGPT",
+            "擴散模型（diffusion models）"
+        ],
+        "correct_answer_index": 3,
+        "correct_answer_letter": "D",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "生成式 AI 應用領域與常見工具",
+        "concept": "擴散模型",
+        "explanation": "擴散模型是2025年常用於生成高質量圖像的生成式AI技術，適合創作圖像內容。",
+        "number": 829,
+        "date": "2026-12-05"
+    },
+    {
+        "question": "以下哪項不是No Code / Low Code工具在2025年導入的限制？",
+        "options": [
+            "開發速度相對傳統編碼慢",
+            "高度客製化複雜業務流程的困難",
+            "安全與合規性的潛在風險",
+            "平台供應商依賴與數據封閉問題"
+        ],
+        "correct_answer_index": 0,
+        "correct_answer_letter": "A",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "No Code / Low Code 的優勢與限制",
+        "concept": "限制",
+        "explanation": "No Code / Low Code的優勢之一是快速開發，故開發速度相較傳統編碼慢不正確；其他皆為實際限制。",
+        "number": 830,
+        "date": "2026-12-05"
+    },
+    {
+        "question": "下列情境中，最適合採用生成式AI導入的是？",
+        "options": [
+            "快速產生行銷文案和客戶服務自動回應",
+            "複雜的實時系統硬體控制需求",
+            "純數據庫的批量資料備份",
+            "手工完成的精密機械操作流程"
+        ],
+        "correct_answer_index": 0,
+        "correct_answer_letter": "A",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "生成式 AI 應用領域與常見工具",
+        "concept": "應用場景",
+        "explanation": "生成式AI擅長內容創作與自動化會話回應，適合快速行銷及客服場景，不適用於硬體或精密流程控制。",
+        "number": 831,
+        "date": "2026-12-05"
+    },
+    {
+        "question": "何種No Code / Low Code應用較容易遭遇擴展性瓶頸？",
+        "options": [
+            "基礎的數據可視化報告",
+            "簡單表單自動化流程",
+            "靜態內容管理網站",
+            "大規模多系統整合的企業級應用"
+        ],
+        "correct_answer_index": 3,
+        "correct_answer_letter": "D",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "No Code / Low Code 的優勢與限制",
+        "concept": "擴展性瓶頸",
+        "explanation": "大型多系統整合需求複雜，No Code / Low Code平台常因架構限制而遇到擴展性的挑戰。",
+        "number": 832,
+        "date": "2026-12-05"
+    },
+    {
+        "question": "下列何者描述生成式AI導入評估的正確要點？",
+        "options": [
+            "忽略數據安全和隱私問題",
+            "評估業務流程是否適合AI自動化和生成內容",
+            "內部完全無需技術支持即可任意導入",
+            "僅關注成本，不考慮效益"
+        ],
+        "correct_answer_index": 1,
+        "correct_answer_letter": "B",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "生成式 AI 導入評估規劃",
+        "concept": "導入評估",
+        "explanation": "導入生成式AI前必須評估業務是否適合自動化，並考慮流程效益與風險，忽視技術支持和安全都不正確。",
+        "number": 833,
+        "date": "2026-12-05"
+    },
+    {
+        "question": "以下哪個工具類型常被用於低程式碼環境協助開發生成式AI應用？",
+        "options": [
+            "離線運作且無連網功能的編輯器",
+            "自然語言提示驅動的應用構建平台",
+            "基於手寫代碼的純命令行工具",
+            "不支援外部API的獨立桌面應用"
+        ],
+        "correct_answer_index": 1,
+        "correct_answer_letter": "B",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "No Code / Low Code 的基本概念",
+        "concept": "工具特性",
+        "explanation": "2025年主流No Code / Low Code平台強調自然語言提示和API整合，便於快速構建和部署生成式AI應用。",
+        "number": 834,
+        "date": "2026-12-05"
     }
 ]

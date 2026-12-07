@@ -22018,5 +22018,175 @@
         "explanation": "公平性評估旨在檢查並避免AI系統因訓練資料或設計偏見而對某些群體造成不公或歧視。其他選項非公平性相關目標。",
         "number": 1290,
         "date": "2026-12-04"
+    },
+    {
+        "question": "在資料整理與分析流程中，ETL的主要步驟包括哪三個階段？",
+        "options": [
+            "抽取(Extract)、訓練(Train)、驗證(Validate)",
+            "探索(Explore)、載入(Load)、評估(Evaluate)",
+            "抽取(Extract)、轉換(Transform)、載入(Load)",
+            "探索(Explore)、轉換(Transform)、學習(Learn)"
+        ],
+        "correct_answer_index": 2,
+        "correct_answer_letter": "C",
+        "topic": "資料處理與分析概念",
+        "subtopic": "資料整理與分析流程",
+        "concept": "ETL流程",
+        "explanation": "ETL指的是資料的抽取(Extract)、轉換(Transform)與載入(Load)三大流程，是資料整理與分析的基礎步驟。",
+        "number": 1291,
+        "date": "2026-12-07"
+    },
+    {
+        "question": "在資料整理過程中，下列哪項最能有效避免資料遺失與混淆？",
+        "options": [
+            "資料標準化與缺失值處理",
+            "增加資料欄位數量",
+            "資料分群與叢集",
+            "隨機抽樣資料抽取"
+        ],
+        "correct_answer_index": 0,
+        "correct_answer_letter": "A",
+        "topic": "資料處理與分析概念",
+        "subtopic": "資料整理與分析流程",
+        "concept": "資料前處理",
+        "explanation": "資料標準化與缺失值處理是避免資料遺失與混淆的關鍵步驟，可以提升後續分析的準確性。",
+        "number": 1292,
+        "date": "2026-12-07"
+    },
+    {
+        "question": "企業在資料隱私政策中，最重要的原則是什麼？",
+        "options": [
+            "忽視使用者的資料權益以節省成本",
+            "限制所有資料使用不受監管",
+            "確保資料透明度與個人同意",
+            "免費提供所有資料給公眾使用"
+        ],
+        "correct_answer_index": 2,
+        "correct_answer_letter": "C",
+        "topic": "資料隱私與安全",
+        "subtopic": "資料隱私與安全",
+        "concept": "資料隱私原則",
+        "explanation": "資料隱私政策最重要的是確保資料透明且取得個人同意，尊重使用者的隱私權利。",
+        "number": 1293,
+        "date": "2026-12-07"
+    },
+    {
+        "question": "何者不屬於資料隱私保護中常用的技術？",
+        "options": [
+            "匿名化處理",
+            "資料加密",
+            "權限管理",
+            "資料分群"
+        ],
+        "correct_answer_index": 3,
+        "correct_answer_letter": "D",
+        "topic": "資料隱私與安全",
+        "subtopic": "資料隱私與安全",
+        "concept": "資料隱私技術",
+        "explanation": "資料加密、匿名化與權限管理都是資料隱私保護常用的技術，資料分群主要是資料分析的方法，非隱私保護技術。",
+        "number": 1294,
+        "date": "2026-12-07"
+    },
+    {
+        "question": "監督式學習與非監督式學習的主要差異是什麼？",
+        "options": [
+            "監督式學習有標籤資料，非監督式學習無標籤資料",
+            "兩者皆使用無標籤資料",
+            "監督式學習無標籤資料，非監督式學習有標籤資料",
+            "兩者皆使用有標籤資料"
+        ],
+        "correct_answer_index": 0,
+        "correct_answer_letter": "A",
+        "topic": "機器學習基本原理",
+        "subtopic": "機器學習類型",
+        "concept": "監督學習與非監督學習",
+        "explanation": "監督式學習依賴有標籤的資料進行訓練，非監督式學習則用無標籤資料進行資料分群或結構學習。",
+        "number": 1295,
+        "date": "2026-12-07"
+    },
+    {
+        "question": "在機器學習中引入正則化(L1與L2)的主要目的是？",
+        "options": [
+            "加快模型訓練速度",
+            "增加模型參數數量",
+            "控制模型的複雜度以避免過擬合",
+            "提升資料量的大小"
+        ],
+        "correct_answer_index": 2,
+        "correct_answer_letter": "C",
+        "topic": "機器學習基本原理",
+        "subtopic": "模型正則化",
+        "concept": "正則化技術",
+        "explanation": "正則化技術如L1與L2透過限制模型參數來控制複雜度，減少過擬合現象，提升模型泛化能力。",
+        "number": 1296,
+        "date": "2026-12-07"
+    },
+    {
+        "question": "在考慮資料隱私時，下列哪種法規框架對企業AI治理影響最大？",
+        "options": [
+            "歐盟GDPR規範嚴格資料保護",
+            "美國地方教育法",
+            "當地消防安全法規",
+            "開放資料共享政策"
+        ],
+        "correct_answer_index": 0,
+        "correct_answer_letter": "A",
+        "topic": "資料隱私與安全",
+        "subtopic": "AI治理與法規",
+        "concept": "資料隱私法規",
+        "explanation": "歐盟GDPR是全球廣泛且嚴格的資料隱私保護法規，對企業AI資料治理有重大影響。",
+        "number": 1297,
+        "date": "2026-12-07"
+    },
+    {
+        "question": "在資料分析流程中，何者為非正確的資料前處理步驟？",
+        "options": [
+            "轉換資料格式與標準化",
+            "隨機刪除缺失資料而不補充",
+            "處理遺漏值與異常值",
+            "進行特徵工程與編碼"
+        ],
+        "correct_answer_index": 1,
+        "correct_answer_letter": "B",
+        "topic": "資料處理與分析概念",
+        "subtopic": "資料整理與分析流程",
+        "concept": "資料前處理",
+        "explanation": "隨機刪除缺失資料會損失重要樣本，正確是妥善補充或修正缺失資料。",
+        "number": 1298,
+        "date": "2026-12-07"
+    },
+    {
+        "question": "強化學習中的Q-Learning演算法主要用於什麼目標？",
+        "options": [
+            "非監督降維處理",
+            "尋找策略以最大化累積獎勵",
+            "資料分群分析",
+            "監督式分類任務"
+        ],
+        "correct_answer_index": 1,
+        "correct_answer_letter": "B",
+        "topic": "機器學習基本原理",
+        "subtopic": "強化學習",
+        "concept": "Q-Learning",
+        "explanation": "Q-Learning是強化學習中用於學習最佳行為策略以最大化長期累積獎勵的演算法。",
+        "number": 1299,
+        "date": "2026-12-07"
+    },
+    {
+        "question": "資料匿名化主要目的是什麼？",
+        "options": [
+            "提升資料使用效率",
+            "增加資料複雜度",
+            "保護個人身份資訊免受識別",
+            "減少資料儲存空間"
+        ],
+        "correct_answer_index": 2,
+        "correct_answer_letter": "C",
+        "topic": "資料隱私與安全",
+        "subtopic": "資料隱私",
+        "concept": "匿名化技術",
+        "explanation": "資料匿名化是刻意移除或隱藏個人身份資訊，以保護隱私不被外泄或識別。",
+        "number": 1300,
+        "date": "2026-12-07"
     }
 ]

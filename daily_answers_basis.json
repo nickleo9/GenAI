@@ -22708,5 +22708,175 @@
         "difficulty": "高",
         "number": 1330,
         "date": "2026-12-14"
+    },
+    {
+        "question": "在人工智慧的分類中，下列哪一項最正確描述生成式AI的核心功能？",
+        "options": [
+            "根據已有資料創建新內容如文字、影像或聲音",
+            "透過模式辨識來分類輸入資料的類別",
+            "利用過去資料自動調整決策策略以優化目標",
+            "數據清洗與轉換以提升模型預測準確性"
+        ],
+        "correct_answer_index": 0,
+        "correct_answer_letter": "A",
+        "topic": "AI 的定義與分類",
+        "subtopic": "AI 的基本分類",
+        "concept": "生成式 AI",
+        "explanation": "生成式AI主要的功能是基於已有資料生成新創作的內容，如文本生成、圖像生成等，與鑑別式AI的分類或辨識任務不同。",
+        "number": 1331,
+        "date": "2026-12-16"
+    },
+    {
+        "question": "哪一種AI分類屬於鑑別式AI的範疇？",
+        "options": [
+            "圖像辨識系統判斷一張照片是否有人臉存在",
+            "利用數據創造虛擬角色與場景的模擬",
+            "自動生成文章與報告的自然語言生成(NLG)",
+            "以深度強化學習調整機器人活動策略"
+        ],
+        "correct_answer_index": 0,
+        "correct_answer_letter": "A",
+        "topic": "AI 的定義與分類",
+        "subtopic": "AI 的基本分類",
+        "concept": "鑑別式 AI",
+        "explanation": "鑑別式AI專注於辨識或分類問題，例如判斷影像是否包含特定物件，是典型的分類任務。",
+        "number": 1332,
+        "date": "2026-12-16"
+    },
+    {
+        "question": "下列何者非AI的主要分類方式？",
+        "options": [
+            "生成型AI",
+            "分析型AI",
+            "管理型AI",
+            "預測型AI"
+        ],
+        "correct_answer_index": 2,
+        "correct_answer_letter": "C",
+        "topic": "AI 的定義與分類",
+        "subtopic": "AI 建構分類",
+        "concept": "AI 分類原則",
+        "explanation": "AI的主要分類包含分析型、預測型與生成型，管理型AI不是常見的分類方式。",
+        "number": 1333,
+        "date": "2026-12-16"
+    },
+    {
+        "question": "在整合應用中，鑑別式AI與生成式AI結合的主要優點是什麼？",
+        "options": [
+            "取消對大數據的依賴，提高單一數據精確度",
+            "能夠讓生成內容更符合現實與需求，減少錯誤",
+            "避免模型訓練過程中的過擬合現象",
+            "能夠提升資料清洗與預處理的效率"
+        ],
+        "correct_answer_index": 1,
+        "correct_answer_letter": "B",
+        "topic": "鑑別式 AI 與生成式 AI 的整合應用",
+        "subtopic": "模型整合優勢",
+        "concept": "生成式與鑑別式 AI 結合",
+        "explanation": "將鑑別式AI用於檢查生成式AI的輸出，可以提高生成內容的準確性和合理性，減少錯誤與不符需求的情況。",
+        "number": 1334,
+        "date": "2026-12-16"
+    },
+    {
+        "question": "舉例說明企業採用鑑別式AI與生成式AI整合應用的場景，下列哪一項較不適合？",
+        "options": [
+            "客服聊天機器人，生成回答並判斷用戶意圖",
+            "醫療影像診斷輔助與報告生成",
+            "單純數據備份與存儲系統的管理",
+            "自動駕駛系統中圖片識別與路徑生成"
+        ],
+        "correct_answer_index": 2,
+        "correct_answer_letter": "C",
+        "topic": "鑑別式 AI 與生成式 AI 的整合應用",
+        "subtopic": "應用場景判斷",
+        "concept": "AI整合實務",
+        "explanation": "數據備份與存儲管理不涉及複雜判斷或創造內容，較不適合使用鑑別式與生成式AI整合技術。",
+        "number": 1335,
+        "date": "2026-12-16"
+    },
+    {
+        "question": "基本上，鑑別式AI與生成式AI的區別在於：",
+        "options": [
+            "兩者皆為生成內容，但鑑別式AI速度較快",
+            "鑑別式AI專注於辨識資料特徵，生成式AI產生內容",
+            "鑑別式AI生成新數據，生成式AI用於分類及判斷",
+            "兩者都是數據清洗和轉換的自動化工具"
+        ],
+        "correct_answer_index": 1,
+        "correct_answer_letter": "B",
+        "topic": "鑑別式 AI 與生成式 AI 的基本原理",
+        "subtopic": "原理比較",
+        "concept": "鑑別式與生成式AI差異",
+        "explanation": "鑑別式AI專注於識別、分辨數據的特徵或類別，而生成式AI則用來創造新的資料內容。",
+        "number": 1336,
+        "date": "2026-12-16"
+    },
+    {
+        "question": "以下對鑑別式AI與生成式AI的描述，何者錯誤？",
+        "options": [
+            "生成式AI可用於對話機器人的內容生成",
+            "生成式AI能自動創造不曾出現過的文字或圖像",
+            "鑑別式AI可用於辨認圖片中的物件",
+            "鑑別式AI常用於數據生成與創造新資料"
+        ],
+        "correct_answer_index": 3,
+        "correct_answer_letter": "D",
+        "topic": "鑑別式 AI 與生成式 AI 的基本原理",
+        "subtopic": "正誤判斷",
+        "concept": "AI分類應用",
+        "explanation": "數據生成與創造新資料是生成式AI的特點，鑑別式AI主要用於辨識與分類，選項C錯誤。",
+        "number": 1337,
+        "date": "2026-12-16"
+    },
+    {
+        "question": "生成式AI在應用時經常搭配鑑別式AI，這種結合對系統最大的好處是什麼？",
+        "options": [
+            "替代人工執行所有決策與管理工作",
+            "透過判斷生成內容的合理性，提升輸出品質",
+            "大量提升模型訓練速度與計算效率",
+            "將數據轉換為標準格式以利分析"
+        ],
+        "correct_answer_index": 1,
+        "correct_answer_letter": "B",
+        "topic": "鑑別式 AI 與生成式 AI 的整合應用",
+        "subtopic": "系統優化",
+        "concept": "模型整合應用",
+        "explanation": "鑑別式AI可用於過濾和判斷生成式AI的輸出結果，進而提升內容的合理性和質量。",
+        "number": 1338,
+        "date": "2026-12-16"
+    },
+    {
+        "question": "以下哪一項是AI的基本定義？",
+        "options": [
+            "使用演算法與數據讓計算機模擬人類智能行為",
+            "將大量數據以壓縮方式儲存以節省空間",
+            "創造可以自我修復硬體的智能裝置",
+            "促使人類機器完成重複性手動操作"
+        ],
+        "correct_answer_index": 0,
+        "correct_answer_letter": "A",
+        "topic": "AI 的定義與分類",
+        "subtopic": "AI 基礎定義",
+        "concept": "人工智慧定義",
+        "explanation": "AI是利用算法與數據使機器能模擬類似人類的智能行為，如學習、推理與決策。",
+        "number": 1339,
+        "date": "2026-12-16"
+    },
+    {
+        "question": "從應用角度判斷，鑑別式AI與生成式AI的整合運用最適合下列何種用途？",
+        "options": [
+            "單純的資料錄入作業",
+            "資料備份與災難復原",
+            "醫療診斷輔助及病歷自動生成",
+            "電子郵件垃圾信過濾"
+        ],
+        "correct_answer_index": 2,
+        "correct_answer_letter": "C",
+        "topic": "鑑別式 AI 與生成式 AI 的整合應用",
+        "subtopic": "實務應用",
+        "concept": "AI應用效果",
+        "explanation": "醫療診斷需要鑑別式AI分辨疾病特徵，生成式AI則可製作病歷報告，兩者整合效果佳。",
+        "number": 1340,
+        "date": "2026-12-16"
     }
 ]

@@ -14856,5 +14856,192 @@
         "explanation": "生成高質量自然語言是生成式 AI 的優勢，並非 No Code / Low Code 的限制。限制多集中在客製化能力、擴展性及供應商鎖定問題。",
         "number": 874,
         "date": "2026-12-15"
+    },
+    {
+        "question": "下列哪一項最佳描述如何善用生成式 AI 工具以提升企業內容創作效率？",
+        "options": [
+            "先使用 AI 工具產出草稿，再完全不經人工審核直接發布",
+            "避免使用生成式 AI，改用傳統人工創作減少風險",
+            "只依賴 ChatGPT 單一聊天模型以完成所有創作需求",
+            "透過多模態 AI 工具結合文字與影像輸出，實現一站式內容生成"
+        ],
+        "correct_answer_index": 3,
+        "correct_answer_letter": "D",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "如何善用生成式 AI 工具",
+        "concept": "多模態生成",
+        "explanation": "善用生成式 AI 工具的關鍵是結合多模態能力，如文字、圖片、影片等，使內容產出更整合有效，而非單一模型或完全不人工審核。",
+        "number": 875,
+        "date": "2026-12-17"
+    },
+    {
+        "question": "針對生成式 AI 工具的導入評估，下列何者為誤？",
+        "options": [
+            "導入評估應該涵蓋準備度、效益、風險及可運營性評估",
+            "單純以模型準確率作為唯一導入指標即可",
+            "導入後須持續監控數據漂移及使用率，調整策略",
+            "先定義業務目標與 KPI，再進行小規模驗證"
+        ],
+        "correct_answer_index": 1,
+        "correct_answer_letter": "B",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "生成式 AI 導入評估",
+        "concept": "評估多面向",
+        "explanation": "生成式 AI 導入評估不可只看模型準確率，需綜合準備度、效益、風險及後續可運營性多面向評估。",
+        "number": 876,
+        "date": "2026-12-17"
+    },
+    {
+        "question": "在企業生成式 AI 導入規劃中，哪一個階段首要任務是盤點業務痛點與法遵要求？",
+        "options": [
+            "試點期",
+            "準備期",
+            "擴散期",
+            "擴大期"
+        ],
+        "correct_answer_index": 1,
+        "correct_answer_letter": "B",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "生成式 AI 導入規劃",
+        "concept": "導入階段劃分",
+        "explanation": "導入規劃中的準備期重點是定義導入邊界，包括盤點業務痛點、資料條件、法遵需求及資安等基礎工作。",
+        "number": 877,
+        "date": "2026-12-17"
+    },
+    {
+        "question": "在何種情境下生成式 AI 工具最適合先行導入？",
+        "options": [
+            "負責高風險決策的核心業務流程",
+            "新開發業務且缺乏歷史數據的領域",
+            "高重複性且低風險的內部行政作業",
+            "純創新研發且無明確品質標準的專案"
+        ],
+        "correct_answer_index": 2,
+        "correct_answer_letter": "C",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "生成式 AI 導入規劃",
+        "concept": "風險與場景評估",
+        "explanation": "低風險、高重複性的內部行政作業是企業生成式 AI 導入的首選場景，有利於快速取得量化效益並降低風險。",
+        "number": 878,
+        "date": "2026-12-17"
+    },
+    {
+        "question": "生成式 AI 工具導入後，評估其效益時應同時收集哪些指標類型？",
+        "options": [
+            "僅定性指標如使用者感受與滿意度",
+            "定量與定性指標並行，如效能與用戶反饋",
+            "只看模型準確率無需考量其他指標",
+            "僅定量指標如處理時間與成本"
+        ],
+        "correct_answer_index": 1,
+        "correct_answer_letter": "B",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "生成式 AI 導入評估",
+        "concept": "多元評估指標",
+        "explanation": "評估生成式 AI 效益需同時考慮定量（如成本、效能）和定性（如用戶體驗、滿意度）指標，避免片面判斷。",
+        "number": 879,
+        "date": "2026-12-17"
+    },
+    {
+        "question": "下列哪項不是生成式 AI 導入評估時常見的風險類型？",
+        "options": [
+            "幻覺問題與輸出不穩定",
+            "合規風險與跨境資料監管",
+            "生產力過度提升達成全面自動化",
+            "資料外洩與資安缺口"
+        ],
+        "correct_answer_index": 2,
+        "correct_answer_letter": "C",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "生成式 AI 導入評估",
+        "concept": "風險管理",
+        "explanation": "生產力提升是生成式 AI 的優勢，過度提升導致全面自動化並非典型導入風險，真正風險包含資安、合規及輸出穩定性。",
+        "number": 880,
+        "date": "2026-12-17"
+    },
+    {
+        "question": "何謂生成式 AI 導入規劃中的“Agentic AI”概念？",
+        "options": [
+            "AI 用於數據蒐集而非生成",
+            "AI 主動執行任務並整合多重工具",
+            "AI 僅被動回答使用者問題",
+            "AI 僅用於創作圖片和影片"
+        ],
+        "correct_answer_index": 1,
+        "correct_answer_letter": "B",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "生成式 AI 導入規劃",
+        "concept": "Agentic AI",
+        "explanation": "Agentic AI 指的是能主動執行任務並整合多種工具的生成式 AI，比單純回答問題的被動 AI 更具自主性。",
+        "number": 881,
+        "date": "2026-12-17"
+    },
+    {
+        "question": "在導入生成式 AI 工具時，何者為正確的治理最低配置？",
+        "options": [
+            "完全開放用戶自由使用，減少政策限制",
+            "只由 IT 部門負責，不需跨部門協作",
+            "成立 AI 治理小組、建立使用政策、及輸出審核機制",
+            "只管技術升級，忽略使用紀錄與培訓"
+        ],
+        "correct_answer_index": 2,
+        "correct_answer_letter": "C",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "生成式 AI 導入規劃",
+        "concept": "治理架構",
+        "explanation": "生成式 AI 導入必須成立跨部門治理小組，建立明確使用政策及高風險輸出人工審核機制，才能保障安全與合規。",
+        "number": 882,
+        "date": "2026-12-17"
+    },
+    {
+        "question": "以下哪一項不是生成式 AI 工具善用的正確做法？",
+        "options": [
+            "結合產業專業知識設計提示詞與流程",
+            "依任務挑選合適工具，避免把所有需求壓在單一模型",
+            "將 AI 工具用於輔助決策並結合人工覆核",
+            "完全依賴 AI 輸出結果，忽略風險控制"
+        ],
+        "correct_answer_index": 3,
+        "correct_answer_letter": "D",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "如何善用生成式 AI 工具",
+        "concept": "風險控制",
+        "explanation": "完全依賴 AI 輸出可能產生錯誤與風險，正確做法是結合人工覆核並控制風險。",
+        "number": 883,
+        "date": "2026-12-17"
+    },
+    {
+        "question": "生成式 AI 導入評估中，若要衡量 ROI（投資報酬率），何者計算方式正確？",
+        "options": [
+            "只計算成本投入，不考慮收益",
+            "節省工時時間直接視為現金收益",
+            "(金額化效益 - 投資額) / 投資額",
+            "投資額 / 金額化效益"
+        ],
+        "correct_answer_index": 2,
+        "correct_answer_letter": "C",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "生成式 AI 導入評估",
+        "concept": "ROI計算",
+        "explanation": "ROI計算為(金額化效益減投資額)除以投資額，是衡量投入與回報比例的標準方式。",
+        "number": 884,
+        "date": "2026-12-17"
+    },
+    {
+        "question": "企業在生成式 AI 導入規劃中，為避免風險，應先做哪項工作？",
+        "options": [
+            "直接全公司推廣，不需分階段驗證",
+            "限定產業用例及使用權限，避免敏感資料外洩",
+            "只依賴外部供應商自行管理風險",
+            "禁止 AI 生成內容供任何員工使用"
+        ],
+        "correct_answer_index": 1,
+        "correct_answer_letter": "B",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "生成式 AI 導入規劃",
+        "concept": "風險防範",
+        "explanation": "為了減少資料外洩與合規風險，企業應先限制 AI 工具的使用範圍與權限，分階段推廣及驗證。",
+        "number": 885,
+        "date": "2026-12-17"
     }
 ]

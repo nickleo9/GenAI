@@ -23048,5 +23048,175 @@
         "explanation": "即使透過治理與監控，也無法保證 AI 模型百分之百準確，風險管理著重在降低錯誤、偏見與潛在損害，而非追求絕對準確。",
         "number": 1350,
         "date": "2026-12-18"
+    },
+    {
+        "question": "在機器學習基本原理中，監督學習與非監督學習的主要差異是？",
+        "options": [
+            "監督學習使用帶標註的資料，非監督學習則不使用標註資料",
+            "監督學習只用數值資料，非監督學習使用文字資料",
+            "監督學習針對輸入特徵進行增強，非監督學習則減少特徵維度",
+            "監督學習僅用線性模型，非監督學習僅用非線性模型"
+        ],
+        "correct_answer_index": 0,
+        "correct_answer_letter": "A",
+        "topic": "AI技術與模型",
+        "subtopic": "機器學習基本原理",
+        "concept": "監督學習 vs 非監督學習",
+        "explanation": "監督學習是指訓練資料有輸出標籤，模型學習從輸入映射到標籤。非監督學習則沒有標籤，主要用於資料探索和分群。",
+        "number": 1351,
+        "date": "2026-12-21"
+    },
+    {
+        "question": "哪一個模型最適合用於分類任務且能有效處理高維稀疏資料？",
+        "options": [
+            "決策樹模型",
+            "貝氏分類器",
+            "主成分分析（PCA）",
+            "K最近鄰（KNN）"
+        ],
+        "correct_answer_index": 1,
+        "correct_answer_letter": "B",
+        "topic": "AI技術與模型",
+        "subtopic": "常見的機器學習模型",
+        "concept": "貝氏分類器",
+        "explanation": "貝氏分類器以概率統計理論為基礎，對高維且稀疏的資料（如文本分類）表現良好。決策樹和KNN通常不易處理高維稀疏資料，PCA是降維方法。",
+        "number": 1352,
+        "date": "2026-12-21"
+    },
+    {
+        "question": "若一個模型過於簡單導致訓練誤差和測試誤差都很高，我們稱這種現象為？",
+        "options": [
+            "正則化（Regularization）",
+            "欠擬合（Underfitting）",
+            "偏差方差平衡（Bias-Variance Tradeoff）",
+            "過擬合（Overfitting）"
+        ],
+        "correct_answer_index": 1,
+        "correct_answer_letter": "B",
+        "topic": "AI技術與模型",
+        "subtopic": "機器學習基本原理",
+        "concept": "欠擬合",
+        "explanation": "欠擬合發生在模型過於簡單，無法捕捉資料的複雜模式，訓練和測試誤差皆高。過擬合則是訓練誤差低但測試誤差高。",
+        "number": 1353,
+        "date": "2026-12-21"
+    },
+    {
+        "question": "在鑑別式 AI 和生成式 AI 的基本原理中，下列敘述何者為非？",
+        "options": [
+            "生成式 AI 可用於資料合成與模擬，鑑別式 AI 用於分類任務",
+            "生成式 AI 可生成新的數據樣本，鑑別式 AI 判斷樣本屬於哪一類",
+            "鑑別式 AI 學習條件機率 P(Y|X)，生成式 AI 學習聯合機率 P(X, Y)",
+            "鑑別式 AI 模型通常用於生成文本與圖片，生成式 AI 常用於分類和識別"
+        ],
+        "correct_answer_index": 3,
+        "correct_answer_letter": "D",
+        "topic": "AI技術與模型",
+        "subtopic": "鑑別式 AI 與生成式 AI 的基本原理",
+        "concept": "鑑別式 vs 生成式 AI",
+        "explanation": "鑑別式 AI 主要用於分類和判別任務，如判斷輸入屬於哪一類別，生成式 AI 用於生成新的數據，如圖像、文本。第三選項敘述顛倒，為錯誤。",
+        "number": 1354,
+        "date": "2026-12-21"
+    },
+    {
+        "question": "機器學習中，何者描述了模型複雜度增加時訓練誤差與測試誤差變化的現象？",
+        "options": [
+            "梯度消失問題（Gradient Vanishing）",
+            "過擬合現象（Overfitting）",
+            "維度災難（Curse of Dimensionality）",
+            "偏差-變異權衡（Bias-Variance Tradeoff）"
+        ],
+        "correct_answer_index": 3,
+        "correct_answer_letter": "D",
+        "topic": "AI技術與模型",
+        "subtopic": "機器學習基本原理",
+        "concept": "Bias-Variance Tradeoff",
+        "explanation": "偏差-變異權衡描述模型複雜度增加會使偏差減少但變異增加，需找到兩者間的平衡，避免過擬合或欠擬合。",
+        "number": 1355,
+        "date": "2026-12-21"
+    },
+    {
+        "question": "以下哪一種機器學習模型屬於非監督式學習？",
+        "options": [
+            "叢集（Clustering）",
+            "決策樹（Decision Tree）",
+            "邏輯迴歸（Logistic Regression）",
+            "支持向量機（SVM）"
+        ],
+        "correct_answer_index": 0,
+        "correct_answer_letter": "A",
+        "topic": "AI技術與模型",
+        "subtopic": "常見的機器學習模型",
+        "concept": "叢集(Clustering)",
+        "explanation": "叢集屬於非監督學習，無需標註資料，透過資料相似性將資料分組；其他三種皆為監督式學習模型。",
+        "number": 1356,
+        "date": "2026-12-21"
+    },
+    {
+        "question": "生成式 AI 在應用中引入檢索增強生成（RAG）技術的主要目的是？",
+        "options": [
+            "強化生成內容的語境一致性與資訊準確度",
+            "簡化模型架構以減少運算量",
+            "提升模型的文本分類準確率",
+            "增加生成模型的隨機性和創造力"
+        ],
+        "correct_answer_index": 0,
+        "correct_answer_letter": "A",
+        "topic": "AI技術與模型",
+        "subtopic": "鑑別式 AI 與生成式 AI 的基本原理",
+        "concept": "檢索增強生成 RAG",
+        "explanation": "RAG 結合檢索資料庫的知識和生成模型，提升生成文本的準確性和上下文相關性，確保內容更具語境連貫與資訊豐富。",
+        "number": 1357,
+        "date": "2026-12-21"
+    },
+    {
+        "question": "在機器學習模型中，何者是防止模型過擬合的一種常用正則化技術？",
+        "options": [
+            "增加訓練資料量",
+            "L2 正則化（Ridge Regression）",
+            "選擇更深的神經網路結構",
+            "減少特徵數量隨機刪除"
+        ],
+        "correct_answer_index": 1,
+        "correct_answer_letter": "B",
+        "topic": "AI技術與模型",
+        "subtopic": "機器學習基本原理",
+        "concept": "正則化 L2",
+        "explanation": "L2 正則化透過懲罰模型權重大小，幫助減少過擬合，增加模型的泛化能力。其他選項不直接屬於正則化技術。",
+        "number": 1358,
+        "date": "2026-12-21"
+    },
+    {
+        "question": "在鑑別式 AI 與生成式 AI 的混合應用中，下列情境案例最適合使用生成式 AI 的場景為何？",
+        "options": [
+            "根據用戶需求生成創意廣告文案",
+            "從大量圖像中辨識是否存在惡意標誌",
+            "判斷電子郵件是否為垃圾郵件",
+            "根據歷史資料預測股票價格漲跌"
+        ],
+        "correct_answer_index": 0,
+        "correct_answer_letter": "A",
+        "topic": "AI技術與模型",
+        "subtopic": "鑑別式 AI 與生成式 AI 的基本原理",
+        "concept": "生成式AI應用場景",
+        "explanation": "生成式 AI 擅長資料創造與生成，如廣告文案創作；而前兩項更適用鑑別式 AI 做分類或預測任務。",
+        "number": 1359,
+        "date": "2026-12-21"
+    },
+    {
+        "question": "以下哪項描述最準確闡述機器學習中K最近鄰（KNN）模型的原理？",
+        "options": [
+            "利用概率密度函數估計輸入資料的條件機率分布",
+            "基於樣本之間的層次結構對資料進行分群",
+            "透過距離度量找出最接近測試樣本的K個訓練樣本並進行投票分類",
+            "將原始特徵映射至高維空間以實現線性可分"
+        ],
+        "correct_answer_index": 2,
+        "correct_answer_letter": "C",
+        "topic": "AI技術與模型",
+        "subtopic": "常見的機器學習模型",
+        "concept": "K最近鄰 KNN",
+        "explanation": "KNN模型透過計算測試樣本與訓練樣本的距離，選出最近的K個鄰居，通過多數投票決定分類結果。",
+        "number": 1360,
+        "date": "2026-12-21"
     }
 ]

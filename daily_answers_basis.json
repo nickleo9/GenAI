@@ -23218,5 +23218,175 @@
         "explanation": "KNN模型透過計算測試樣本與訓練樣本的距離，選出最近的K個鄰居，通過多數投票決定分類結果。",
         "number": 1360,
         "date": "2026-12-21"
+    },
+    {
+        "question": "根據現代AI的定義，下列哪一項最符合生成式AI的特性？",
+        "options": [
+            "C. 專注於數據加密與隱私保護技術",
+            "A. 能分析並鑑別輸入資料的真偽後進行分類",
+            "D. 僅用於資料庫查詢與檢索工作",
+            "B. 根據輸入提示產生新的文本、圖像或其他內容"
+        ],
+        "correct_answer_index": 3,
+        "correct_answer_letter": "D",
+        "topic": "AI 的定義與分類",
+        "subtopic": "生成式AI定義",
+        "concept": "生成式AI特性",
+        "explanation": "生成式AI的主要功能是依據輸入的提示詞產生全新的內容，如文本、影像或音訊，而非僅進行鑑別或分類。",
+        "number": 1361,
+        "date": "2026-12-23"
+    },
+    {
+        "question": "以下關於鑑別式AI與生成式AI的比較，何者敘述錯誤？",
+        "options": [
+            "C. 鑑別式AI無法用於預測未來數據趨勢",
+            "A. 鑑別式AI專注於判斷輸入事物的真偽或類別",
+            "D. 生成式AI可用於內容創作和輔助決策",
+            "B. 生成式AI透過模仿原始數據生成新數據"
+        ],
+        "correct_answer_index": 0,
+        "correct_answer_letter": "A",
+        "topic": "鑑別式 AI 與生成式 AI 的整合應用",
+        "subtopic": "鑑別式與生成式AI比較",
+        "concept": "AI模型分類",
+        "explanation": "鑑別式AI不僅能判斷真偽或類別，也能用於預測分析。因此敘述「無法用於預測未來數據趨勢」是錯誤的。",
+        "number": 1362,
+        "date": "2026-12-23"
+    },
+    {
+        "question": "在一個綜合應用系統中，鑑別式AI與生成式AI整合的主要優勢是：",
+        "options": [
+            "D. 完全取代人工監督分析",
+            "A. 可同時完成資料的分類判斷與創造新內容的任務",
+            "B. 降低模型計算資源的使用率",
+            "C. 提高資料加密強度與存取速度"
+        ],
+        "correct_answer_index": 1,
+        "correct_answer_letter": "B",
+        "topic": "鑑別式 AI 與生成式 AI 的整合應用",
+        "subtopic": "整合應用優勢",
+        "concept": "混合AI系統",
+        "explanation": "鑑別式AI擅長分類與判斷，生成式AI擅長內容創造，整合可互補提升系統整體能力。",
+        "number": 1363,
+        "date": "2026-12-23"
+    },
+    {
+        "question": "人工智慧治理的核心目標不包括下列哪一項？",
+        "options": [
+            "A. 確保AI技術應用的透明度與公平性",
+            "D. 促進AI技術的可信任發展與監管",
+            "C. 完全移除AI系統的任何風險",
+            "B. 強化AI的數據隱私與安全策略"
+        ],
+        "correct_answer_index": 2,
+        "correct_answer_letter": "C",
+        "topic": "AI 治理概念",
+        "subtopic": "治理目標",
+        "concept": "風險管理",
+        "explanation": "AI治理目標致力於風險管控與降低，而非完全移除所有風險，因為任何複雜系統都無法做到零風險。",
+        "number": 1364,
+        "date": "2026-12-23"
+    },
+    {
+        "question": "以下哪一項不屬於AI分類中的主要類型？",
+        "options": [
+            "A. 分析型AI（Analytical AI）",
+            "D. 幻覺型AI（Hallucinatory AI）",
+            "B. 預測型AI（Predictive AI）",
+            "C. 生成式AI（Generative AI）"
+        ],
+        "correct_answer_index": 1,
+        "correct_answer_letter": "B",
+        "topic": "AI 的定義與分類",
+        "subtopic": "AI類型",
+        "concept": "AI分類",
+        "explanation": "幻覺型AI並非正式AI分類，生成式AI已經涵蓋創造新內容，幻覺（hallucination）是生成式AI偶發錯誤的現象。",
+        "number": 1365,
+        "date": "2026-12-23"
+    },
+    {
+        "question": "在AI治理中，『可解釋性（Explainability）』是指什麼？",
+        "options": [
+            "C. AI系統需無限制存取所有數據",
+            "B. 使用者能清楚理解AI模型如何做出決策",
+            "A. AI系統必須能完全自主決策不依賴人類",
+            "D. 強調AI模型必須具備自我修正能力"
+        ],
+        "correct_answer_index": 1,
+        "correct_answer_letter": "B",
+        "topic": "AI 治理概念",
+        "subtopic": "治理原則",
+        "concept": "模型透明度",
+        "explanation": "可解釋性是指讓使用者或管理者理解模型決策機制，提升信任及監管效果。",
+        "number": 1366,
+        "date": "2026-12-23"
+    },
+    {
+        "question": "如果企業想同時利用鑑別式AI進行欺詐行為偵測，及生成式AI製作客製化的自動回覆，整合系統中最關鍵的挑戰通常是：",
+        "options": [
+            "C. 消除生成式AI中所有負面情緒語意",
+            "A. 鑑別與生成模型的資料格式一致與接口整合",
+            "B. 減少鑑別模型的準確率以提升生成模型速度",
+            "D. 將鑑別式AI轉換成非監督學習模型"
+        ],
+        "correct_answer_index": 1,
+        "correct_answer_letter": "B",
+        "topic": "鑑別式 AI 與生成式 AI 的整合應用",
+        "subtopic": "整合技術挑戰",
+        "concept": "模型系統整合",
+        "explanation": "鑑別與生成模型往往數據格式與輸出不同，需解決介面兼容與資料流問題才能有效整合。",
+        "number": 1367,
+        "date": "2026-12-23"
+    },
+    {
+        "question": "AI治理中『風險評估』應該優先包含下列哪一項？",
+        "options": [
+            "B. 檢查AI系統的運作速度是否達標",
+            "D. 限制AI系統只能處理結構化資料",
+            "C. 強化使用者對AI結果的完全依賴",
+            "A. 預測AI產生的錯誤決策及其影響"
+        ],
+        "correct_answer_index": 3,
+        "correct_answer_letter": "D",
+        "topic": "AI 治理概念",
+        "subtopic": "風險評估",
+        "concept": "風險管理",
+        "explanation": "風險評估重點在於預測可能錯誤決策與不良後果，幫助制定有效管控策略。",
+        "number": 1368,
+        "date": "2026-12-23"
+    },
+    {
+        "question": "在AI的定義與分類中，何者是鑑別式AI的主要應用？",
+        "options": [
+            "A. 分類電子郵件為垃圾郵件或非垃圾郵件",
+            "D. 創建自動化決策流程的工作流編排",
+            "C. 模擬人類對話的聊天機器人生成回應",
+            "B. 基於文本提示生成詩歌與故事"
+        ],
+        "correct_answer_index": 0,
+        "correct_answer_letter": "A",
+        "topic": "AI 的定義與分類",
+        "subtopic": "鑑別式AI應用",
+        "concept": "AI應用案例",
+        "explanation": "鑑別式AI主要用於判斷與分類任務，如垃圾郵件檢測；而生成型AI則用於內容創建。",
+        "number": 1369,
+        "date": "2026-12-23"
+    },
+    {
+        "question": "以下哪一項不是AI治理所需關注的議題？",
+        "options": [
+            "C. 促進AI完全取代人類所有工作",
+            "B. 監督AI演算法中的偏見與不公",
+            "D. 制定AI使用的法律與倫理標準",
+            "A. 確保AI不侵犯使用者隱私權"
+        ],
+        "correct_answer_index": 0,
+        "correct_answer_letter": "A",
+        "topic": "AI 治理概念",
+        "subtopic": "治理重點",
+        "concept": "AI倫理",
+        "explanation": "AI治理不鼓勵也不支持AI完全取代人類工作，而是強調負責任且公平的技術應用。",
+        "number": 1370,
+        "date": "2026-12-23"
     }
 ]

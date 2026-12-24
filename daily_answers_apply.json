@@ -15383,5 +15383,175 @@
         "explanation": "生成式 AI 上線後需持續監控性能、錯誤率與風險事件，單次驗收不足以確保系統長期穩定與安全。",
         "number": 905,
         "date": "2026-12-22"
+    },
+    {
+        "question": "生成式 AI 風險管理現今最新的核心重點不包括下列何者？",
+        "options": [
+            "強化模型污染及錯誤輸出的事後手動修正",
+            "重視第三方風險與供應鏈安全控管",
+            "從事前合規審查轉向持續治理與即時監控",
+            "建立代理權限控管及可稽核證據留存機制"
+        ],
+        "correct_answer_index": 0,
+        "correct_answer_letter": "A",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "生成式 AI 風險管理",
+        "concept": "最新風險管理趨勢",
+        "explanation": "最新趨勢強調持續性監控與預防措施，而非事後手動修正。強化模型污染與錯誤輸出事後修正雖然重要，但非核心最新趨勢。",
+        "number": 906,
+        "date": "2026-12-24"
+    },
+    {
+        "question": "在生成式 AI 風險管理中，何者屬於技術層面常見的控管方法？",
+        "options": [
+            "建立合規政策文件與持續風險評估",
+            "定期由內部審計小組進行風險復盤",
+            "實施資料外洩防護與最小權限存取",
+            "設立明確治理委員會與責任分工"
+        ],
+        "correct_answer_index": 2,
+        "correct_answer_letter": "C",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "生成式 AI 風險管理",
+        "concept": "技術控管方法",
+        "explanation": "技術控管多著重於資料防護、存取權限以及安全機制，如DLP與IAM等。治理委員會與合規政策偏屬管理面。",
+        "number": 907,
+        "date": "2026-12-24"
+    },
+    {
+        "question": "以下關於 No Code / Low Code 的描述，何者正確？",
+        "options": [
+            "Low Code 完全不允許手寫程式碼以維持純視覺開發",
+            "No Code 更適合企業級複雜系統整合",
+            "Low Code 是指完全由AI自動生成程式碼",
+            "No Code 讓非技術者能無須寫碼即建構應用"
+        ],
+        "correct_answer_index": 3,
+        "correct_answer_letter": "D",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "No Code / Low Code 的基本概念",
+        "concept": "No Code 定義",
+        "explanation": "No Code 平台允許非技術使用者透過視覺工具建立應用，無需寫任何程式碼。Low Code 則允許部分程式碼補充以應付複雜需求。",
+        "number": 908,
+        "date": "2026-12-24"
+    },
+    {
+        "question": "比較 No Code 與 Low Code，下列敘述何者錯誤？",
+        "options": [
+            "Low Code 支援擴充程式碼以滿足複雜需求",
+            "Low Code 適合中大型企業應用",
+            "No Code 更適合快速構建簡易業務流程",
+            "No Code 通常需要較多程式碼維護"
+        ],
+        "correct_answer_index": 3,
+        "correct_answer_letter": "D",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "No Code / Low Code 的基本概念",
+        "concept": "No Code 與 Low Code 比較",
+        "explanation": "No Code 主要訴求是無需寫程式碼，維護負擔較低。Low Code 則因程式碼擴充較多，維護複雜度相對高。",
+        "number": 909,
+        "date": "2026-12-24"
+    },
+    {
+        "question": "在日常企業應用中，No Code 平台最適合用於哪種情境？",
+        "options": [
+            "內部流程自動化與簡單表單設計",
+            "跨系統複雜資料整合與分析",
+            "高性能客製化前端應用開發",
+            "複雜商業邏輯與深度系統接入"
+        ],
+        "correct_answer_index": 0,
+        "correct_answer_letter": "A",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "No Code / Low Code 的基本概念",
+        "concept": "No Code 適用情境",
+        "explanation": "No Code 最適用於簡單自動化流程及表單等場景，不適合涉及複雜邏輯或深度系統整合的任務。",
+        "number": 910,
+        "date": "2026-12-24"
+    },
+    {
+        "question": "生成式 AI 風險管理中，企業重點強調的營運面措施是？",
+        "options": [
+            "從客服與文件審閱開始逐步擴展至高風險決策",
+            "由外包團隊全權負責AI治理管理",
+            "僅依賴技術層面的AI模型監控工具",
+            "只針對高風險決策流程導入治理機制"
+        ],
+        "correct_answer_index": 0,
+        "correct_answer_letter": "A",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "生成式 AI 風險管理",
+        "concept": "營運面措施",
+        "explanation": "企業通常會從較低風險的客服及文件審閱場景導入生成式AI治理，再逐步擴充到高風險決策流程，確保安全與合規。",
+        "number": 911,
+        "date": "2026-12-24"
+    },
+    {
+        "question": "No Code / Low Code 平台的技術架構不包括下列何者？",
+        "options": [
+            "元件與模板層",
+            "前端視覺化設計層",
+            "流程與邏輯引擎",
+            "人力資源管理系統"
+        ],
+        "correct_answer_index": 3,
+        "correct_answer_letter": "D",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "No Code / Low Code 的基本概念",
+        "concept": "技術架構",
+        "explanation": "No Code / Low Code 平台的架構包含視覺設計層、元件庫、流程引擎等，但人力資源管理系統是獨立業務系統，不屬於架構層內容。",
+        "number": 912,
+        "date": "2026-12-24"
+    },
+    {
+        "question": "以下關於生成式 AI 風險管理事件應變措施，何者為是？",
+        "options": [
+            "生成式 AI 不需備用，因為模型可自我修正",
+            "事件應變只需IT團隊管理即可",
+            "只在模型訓練階段執行風險控管即可",
+            "企業須準備模型錯誤時的回滾與應變方案"
+        ],
+        "correct_answer_index": 3,
+        "correct_answer_letter": "D",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "生成式 AI 風險管理",
+        "concept": "事件應變",
+        "explanation": "生成式 AI 錯誤可能導致嚴重風險，企業必須有回滾及應變計劃，並跨團隊協調共同管理。",
+        "number": 913,
+        "date": "2026-12-24"
+    },
+    {
+        "question": "No Code / Low Code 的主要優勢之一是？",
+        "options": [
+            "不需要任何管理及治理措施",
+            "能完全取代傳統軟體工程師",
+            "在所有複雜系統中都能完美運作",
+            "顯著縮短應用開發時間與降低技術門檻"
+        ],
+        "correct_answer_index": 3,
+        "correct_answer_letter": "D",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "No Code / Low Code 的優勢與限制",
+        "concept": "優勢",
+        "explanation": "這兩種平台透過視覺化拖拉方式讓非專業人員也能快速完成開發，顯著提升效率並降低門檻，但仍需適當治理與有侷限性。",
+        "number": 914,
+        "date": "2026-12-24"
+    },
+    {
+        "question": "No Code / Low Code 的限制不包括下列哪項？",
+        "options": [
+            "平台邊界限制導致客製化彈性不足",
+            "需專業工程師全天候維護所有業務流程",
+            "在高度複雜的深度整合上受限",
+            "治理與授權管理可能較為複雜"
+        ],
+        "correct_answer_index": 1,
+        "correct_answer_letter": "B",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "No Code / Low Code 的優勢與限制",
+        "concept": "限制",
+        "explanation": "No Code / Low Code 旨在降低技術需求，使非工程師也可使用，因此不會普遍需要專業工程師全天候維護，但可能限制於複雜客製化和管理層面。",
+        "number": 915,
+        "date": "2026-12-24"
     }
 ]

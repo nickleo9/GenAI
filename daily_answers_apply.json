@@ -15553,5 +15553,175 @@
         "explanation": "No Code / Low Code 旨在降低技術需求，使非工程師也可使用，因此不會普遍需要專業工程師全天候維護，但可能限制於複雜客製化和管理層面。",
         "number": 915,
         "date": "2026-12-24"
+    },
+    {
+        "question": "下列哪一項最能代表生成式 AI 在2025年常見的應用領域？",
+        "options": [
+            "數據庫管理、網路安全、物聯網及硬體設計",
+            "內容創作、程式開發、多模態互動與醫療輔助",
+            "傳統資料庫備份、手動檔案分類、內部通訊及人員管理",
+            "工業機器人操作、能源管理、原料運輸及廢料處理"
+        ],
+        "correct_answer_index": 1,
+        "correct_answer_letter": "B",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "生成式 AI 應用領域與常見工具",
+        "concept": "應用領域識別",
+        "explanation": "2025年生成式AI應用範圍非常廣泛，涵蓋內容創作（文字、圖像、影片）、程式開發、多模態互動（如圖像及語音理解）、專業醫療輔助等領域，而非純粹集中在資料庫或物流等傳統領域。",
+        "number": 916,
+        "date": "2026-12-26"
+    },
+    {
+        "question": "在善用生成式 AI 工具提升工作效率時，下列何者是最佳策略？",
+        "options": [
+            "避免使用提示詞，依靠AI自行判斷所有任務流程",
+            "多用多款工具，不拘於特定任務與目標",
+            "先挑選適合工作場景，清楚設定提示詞，融入流程並保留人工審核",
+            "儘量讓AI完全取代人類判斷，不需人工干預"
+        ],
+        "correct_answer_index": 2,
+        "correct_answer_letter": "C",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "如何善用生成式 AI 工具",
+        "concept": "使用策略",
+        "explanation": "善用生成式AI不在於使用越多工具，而是挑對適合的工作場景、撰寫清晰有效的提示詞、將AI融入工作流程，並且在高風險環境保留人工判斷與審核，才能提升效率並降低錯誤。",
+        "number": 917,
+        "date": "2026-12-26"
+    },
+    {
+        "question": "2025年生成式 AI 在影片生成應用中，常見的工具名稱是？",
+        "options": [
+            "ElevenLabs、Suno、Udio、OpenAI Codex",
+            "Runway、Pika、Hailuo AI、Luma Dream Machine",
+            "Midjourney、Stable Diffusion、Adobe Firefly、Flux",
+            "GitHub Copilot、Cursor、Claude Code、TensorFlow"
+        ],
+        "correct_answer_index": 1,
+        "correct_answer_letter": "B",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "生成式 AI 應用領域與常見工具",
+        "concept": "工具識別",
+        "explanation": "Runway、Pika、Hailuo AI、Luma Dream Machine 是2025年常用於影片生成的生成式AI工具，而Midjourney、Stable Diffusion等主要用於圖像生成。GitHub Copilot等屬程式相關工具，ElevenLabs等是語音工具。",
+        "number": 918,
+        "date": "2026-12-26"
+    },
+    {
+        "question": "導入生成式 AI 評估時，下列何者不是主要評估項目？",
+        "options": [
+            "組織準備度與治理策略",
+            "員工年齡結構與工作經驗長短",
+            "業務目標與使用案例的適用性",
+            "模型的技術可行性與資料準備度"
+        ],
+        "correct_answer_index": 1,
+        "correct_answer_letter": "B",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "生成式 AI 導入評估規劃",
+        "concept": "導入評估項目",
+        "explanation": "生成式AI導入評估主要著眼於業務目標、技術與資料可行性、組織準備度及治理政策，而員工年齡與工作經驗不是評估重點。",
+        "number": 919,
+        "date": "2026-12-26"
+    },
+    {
+        "question": "哪一項策略最適合用於風險管理以降低生成式 AI 導入過程中的資料洩露風險？",
+        "options": [
+            "設定嚴謹的權限控管及資料最小化原則",
+            "加快AI部署速度以搶占市場先機",
+            "無需特別限制AI在高隱私資料的運用",
+            "減少人工審核以降低人員成本"
+        ],
+        "correct_answer_index": 0,
+        "correct_answer_letter": "A",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "生成式 AI 導入評估規劃",
+        "concept": "風險管理",
+        "explanation": "為降低資料洩露風險，應設定嚴格的資料權限控管和採用資料最小化原則；快速部署、高減人工審核及缺乏限制會增加資安風險。",
+        "number": 920,
+        "date": "2026-12-26"
+    },
+    {
+        "question": "考慮將生成式 AI 融入企業工作流程時，下列哪一項是正確的操作流程？",
+        "options": [
+            "只在最高風險環境中使用，減少在日常任務應用",
+            "直接全面導入，完全交由 AI 決策省時省力",
+            "僅用於策略性決策，避免客戶相關的任務",
+            "先選定重複且格式固定的低風險任務試點，再逐步擴大"
+        ],
+        "correct_answer_index": 3,
+        "correct_answer_letter": "D",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "如何善用生成式 AI 工具",
+        "concept": "導入流程",
+        "explanation": "正確導入生成式AI的步驟是先從低風險、重複且格式固定的任務開始試點，測試品質與效果，再逐步擴大應用範圍，避免直接全面交由AI決策。",
+        "number": 921,
+        "date": "2026-12-26"
+    },
+    {
+        "question": "2025年生成式 AI 應用中的工作流自動化，哪一組工具最符合現行主流？",
+        "options": [
+            "Microsoft Copilot、Zapier AI、n8n AI、OpenAI Agents",
+            "GitHub Copilot、Cursor、Adobe Firefly、Midjourney",
+            "ElevenLabs、Suno、Udio、Luma Dream Machine",
+            "Zendesk AI、Intercom Fin、HubSpot AI、Salesforce Einstein"
+        ],
+        "correct_answer_index": 0,
+        "correct_answer_letter": "A",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "生成式 AI 應用領域與常見工具",
+        "concept": "工具搭配",
+        "explanation": "微軟Copilot、Zapier AI、n8n AI及OpenAI Agents 等是主流業務工作流自動化工具，能實現郵件自動化、跨系統操作和智能任務調度。其他選項屬於程式碼、行銷客服或聲音製作工具。",
+        "number": 922,
+        "date": "2026-12-26"
+    },
+    {
+        "question": "下列何者非善用生成式 AI 工具時建議的操作方式？",
+        "options": [
+            "人工審核AI產出結果，避免直接採用",
+            "將AI視為協助者，而非完全取代者",
+            "提示詞清楚具體，描述目標與限制",
+            "用AI完全自動處理高風險決策任務"
+        ],
+        "correct_answer_index": 3,
+        "correct_answer_letter": "D",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "如何善用生成式 AI 工具",
+        "concept": "使用注意事項",
+        "explanation": "高風險決策不宜完全依賴AI自動化，應保留人工審核以避免重大錯誤。提示詞具體、人工審核、以及視AI為輔助工具都是良好的使用原則。",
+        "number": 923,
+        "date": "2026-12-26"
+    },
+    {
+        "question": "生成式 AI 導入評估時，哪項不屬於技術可行性的評估內容？",
+        "options": [
+            "員工對AI技術的接受程度與培訓需求",
+            "是否能與既有系統與流程整合順暢",
+            "系統部署自動化與持續維護能力",
+            "模型架構與性能是否符合需求"
+        ],
+        "correct_answer_index": 0,
+        "correct_answer_letter": "A",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "生成式 AI 導入評估規劃",
+        "concept": "技術可行性評估",
+        "explanation": "技術可行性主要關注模型、系統整合、部署及維護相關技術層面，員工接受度及培訓屬於組織準備度範疇，不屬技術可行性評估。",
+        "number": 924,
+        "date": "2026-12-26"
+    },
+    {
+        "question": "在生成式 AI 導入評估中，下列何者最適合用於衡量效益？",
+        "options": [
+            "每週節省時間、流程重設比例與用例採用率",
+            "模型訓練次數、API 呼叫量與資安報告數",
+            "AI工具使用次數、員工年資及薪資水平",
+            "組織架構調整幅度及人力裁減比率"
+        ],
+        "correct_answer_index": 0,
+        "correct_answer_letter": "A",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "生成式 AI 導入評估規劃",
+        "concept": "效益衡量",
+        "explanation": "評估生成式AI導入成效應以具體衡量指標如每週節省的時間、流程重設比例與用例被採用率等反映實際效益，非直接以技術操作頻率或人事變動為主。",
+        "number": 925,
+        "date": "2026-12-26"
     }
 ]

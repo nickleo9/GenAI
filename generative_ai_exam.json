@@ -13078,5 +13078,175 @@
         "explanation": "2025年台灣積極推動No Code平台，幫助中小企業與傳統產業快速導入生成式AI應用，擴大數位轉型效益。",
         "number": 795,
         "date": "2026-12-20"
+    },
+    {
+        "question": "如果你是企業主管，打算2025年導入生成式AI工具以提升客服效率，以下哪一項是評估導入生成式AI時最重要的首要步驟？",
+        "options": [
+            "直接選擇市場上最新、最強大的AI模型來使用",
+            "先購買通用型AI服務，以便快速試用",
+            "先建立員工AI使用訓練，再考慮業務需求",
+            "先清楚定義業務問題和風險邊界，再選擇適合的工具"
+        ],
+        "correct_answer_index": 3,
+        "correct_answer_letter": "D",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "生成式 AI 導入評估",
+        "concept": "導入評估流程",
+        "explanation": "導入生成式AI時，企業應先釐清具體的業務問題與風險邊界，根據需求選擇合適的AI工具，避免盲目跟風或僅憑模型熱門挑選，這樣才能確保導入的成效與安全。",
+        "number": 796,
+        "date": "2026-12-27"
+    },
+    {
+        "question": "家庭主婦計劃利用生成式AI工具安排全家旅遊行程，以下哪一類工具最推薦用來快速生成旅遊計畫與細節？",
+        "options": [
+            "以影片生成為主的Google Veo",
+            "專注圖片生成的Midjourney工具",
+            "針對多模態對話助手如ChatGPT或Gemini",
+            "專門用於程式開發的Copilot工具"
+        ],
+        "correct_answer_index": 2,
+        "correct_answer_letter": "C",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "如何善用生成式 AI 工具",
+        "concept": "工具選用",
+        "explanation": "多模態對話助手如ChatGPT和Gemini能理解複雜需求並產出文字旅遊計畫，較適合用於旅遊行程安排；其他工具雖強但用途不匹配。",
+        "number": 797,
+        "date": "2026-12-27"
+    },
+    {
+        "question": "比較2025年生成式AI導入評估中以下哪一項策略最有助於確保資料隱私與合規？",
+        "options": [
+            "全部企業資料均使用雲端公開模型以提高效率",
+            "資料分級管理，敏感機密資料禁止上傳公開模型",
+            "不做資料分級，統一使用單一AI服務供應商",
+            "由員工自行判斷哪些資料適合上傳AI平台"
+        ],
+        "correct_answer_index": 1,
+        "correct_answer_letter": "B",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "生成式 AI 導入評估",
+        "concept": "資料治理與安全",
+        "explanation": "資料分級管理是業界最佳做法，可以控管哪些資料可送到雲端模型，哪些必須私有處理，是確保資料安全與合法合規的關鍵。",
+        "number": 798,
+        "date": "2026-12-27"
+    },
+    {
+        "question": "若你是補習班數學老師，想利用生成式AI輔助製作教案，下列哪種應用方式最適合提升教學效率？",
+        "options": [
+            "完全自行寫程式調用AI模型來產生教學內容",
+            "使用圖片生成AI做數學圖形繪製",
+            "使用No Code AI工具快速生成教案模板與練習題",
+            "以影片生成工具製作數學教學短視頻"
+        ],
+        "correct_answer_index": 2,
+        "correct_answer_letter": "C",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "如何善用生成式 AI 工具",
+        "concept": "No Code/Low Code使用",
+        "explanation": "No Code工具可快速幫助非程式人員生成教案內容，節省時間且易於修改，適合數學老師快速整合教學素材。",
+        "number": 799,
+        "date": "2026-12-27"
+    },
+    {
+        "question": "企業導入生成式AI時，何者為非？",
+        "options": [
+            "建立KPI來評估導入效益與風險",
+            "先做小規模PoC測試，再逐步擴大應用",
+            "設定嚴格的資料與模型治理政策",
+            "完全依賴AI結果，不需人工覆核"
+        ],
+        "correct_answer_index": 3,
+        "correct_answer_letter": "D",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "生成式 AI 導入規劃",
+        "concept": "風險管理",
+        "explanation": "完全依賴AI結果極可能導致錯誤擴散，尤其在敏感領域，必須保留人工覆核環節以確保品質與合規。",
+        "number": 800,
+        "date": "2026-12-27"
+    },
+    {
+        "question": "一位自媒體經營者想提升內容行銷效率，2025年應優先選擇哪種生成式AI工具進行文案與多媒體素材產出？",
+        "options": [
+            "Jasper、Notion AI等內容行銷專用工具",
+            "Perplexity知識搜尋整理平台",
+            "Google Veo等影片生成工具",
+            "Copilot程式開發輔助工具"
+        ],
+        "correct_answer_index": 0,
+        "correct_answer_letter": "A",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "如何善用生成式 AI 工具",
+        "concept": "工具選用",
+        "explanation": "Jasper和Notion AI專注於行銷文案與辦公自動化，能幫助自媒體提升內容產出效率，最符合需求。",
+        "number": 801,
+        "date": "2026-12-27"
+    },
+    {
+        "question": "在生成式AI導入評估中，為何推崇先挑選『應用場景』而非直接『選擇模型』？",
+        "options": [
+            "因為不同場景對模型準確度、延遲、成本有不同要求",
+            "因為現成的模型不存在風險",
+            "因為模型性能總是固定不變",
+            "因為先評估模型才能確定業務場景"
+        ],
+        "correct_answer_index": 0,
+        "correct_answer_letter": "A",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "生成式 AI 導入評估",
+        "concept": "場景導向評估",
+        "explanation": "不同業務場景對AI功能與效能有差異，先界定應用場景才能更準確評估合適模型，避免浪費資源。",
+        "number": 802,
+        "date": "2026-12-27"
+    },
+    {
+        "question": "2025年生成式AI在台灣企業導入，常見的應用場景不包括下列哪一項？",
+        "options": [
+            "教育訓練與教材生成",
+            "內部文件整理與行政自動化",
+            "行銷文案與簡報內容生成",
+            "製造業生產設備的物理維修操作"
+        ],
+        "correct_answer_index": 3,
+        "correct_answer_letter": "D",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "生成式 AI 導入規劃",
+        "concept": "應用場景",
+        "explanation": "生成式AI偏重文本、影像及數據分析產出，不適合物理維修操作等硬體層面工作，台灣企業2025年不主流使用於生產設備維修。",
+        "number": 803,
+        "date": "2026-12-27"
+    },
+    {
+        "question": "以下關於生成式AI提示詞管理的說明，何者為是？",
+        "options": [
+            "禁止事項與回覆格式標準不影響生成內容品質",
+            "提示詞管理主要是透過人工選擇，而非自動化工具",
+            "提示詞版本控管有助於避免生成內容因更新帶來結果不穩定",
+            "提示詞無需管理，因為模型會自行解讀使用者意圖"
+        ],
+        "correct_answer_index": 2,
+        "correct_answer_letter": "C",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "生成式 AI 導入規劃",
+        "concept": "提示詞治理",
+        "explanation": "提示詞版本控管能確保生成內容符合預期且穩定，避免因提示詞變化產生不一致結果，是管理生成式AI品質的關鍵。",
+        "number": 804,
+        "date": "2026-12-27"
+    },
+    {
+        "question": "若你是軟體工程經理，準備使用2025年推崇的Cursor或GitHub Copilot輔助團隊研發，下列哪項是規劃導入時的重點？",
+        "options": [
+            "確認團隊使用的程式語言和工作環境是否被該工具支援",
+            "避免設定任何存取權限以提升效率",
+            "優先購買價格最高的方案，確保功能齊全",
+            "著重工具界面是否美觀，忽略後端是否穩定"
+        ],
+        "correct_answer_index": 0,
+        "correct_answer_letter": "A",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "生成式 AI 導入規劃",
+        "concept": "工具適配與部署",
+        "explanation": "工具導入必須與現有研發環境、程式語言兼容，才能真正提升生產力，其他因素次之且需審慎管理。",
+        "number": 805,
+        "date": "2026-12-27"
     }
 ]

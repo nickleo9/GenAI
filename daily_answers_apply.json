@@ -15723,5 +15723,175 @@
         "explanation": "評估生成式AI導入成效應以具體衡量指標如每週節省的時間、流程重設比例與用例被採用率等反映實際效益，非直接以技術操作頻率或人事變動為主。",
         "number": 925,
         "date": "2026-12-26"
+    },
+    {
+        "question": "下列何者最能準確描述生成式AI風險管理的最新趨勢？",
+        "options": [
+            "強調純技術面防護，如模型加密與單點登錄",
+            "以風險分級為核心，整合技術控制、持續監測、人工監督與內容可追溯",
+            "僅靠黑名單與白名單控管生成內容",
+            "依賴單一監控系統監測所有異常行為"
+        ],
+        "correct_answer_index": 1,
+        "correct_answer_letter": "B",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "生成式AI風險管理",
+        "concept": "風險管理整合",
+        "explanation": "最新生成式AI風險管理以風險分級為核心，結合技術控制、持續監測、人工監督和透明可追溯，形成閉環管理，而非僅依賴單一技術手段或簡單的黑白名單控管。",
+        "number": 926,
+        "date": "2026-12-29"
+    },
+    {
+        "question": "在生成式AI的部署前進行紅隊測試主要目的是什麼？",
+        "options": [
+            "找到系統中可能存在的提示注入、越獄及欺騙風險",
+            "測試系統的處理速度和效能指標",
+            "確認系統的網絡連接狀況",
+            "評估用戶體驗介面的友好程度"
+        ],
+        "correct_answer_index": 0,
+        "correct_answer_letter": "A",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "生成式AI風險管理",
+        "concept": "紅隊測試",
+        "explanation": "紅隊測試用於主動找出生成式AI系統中的安全漏洞，如提示注入、越獄和騙取系統行為，以便及早修正，保障系統安全。",
+        "number": 927,
+        "date": "2026-12-29"
+    },
+    {
+        "question": "以下哪一項不是 No Code 與 Low Code 平台的主要技術架構元素？",
+        "options": [
+            "專用硬體加速器的自訂晶片設計",
+            "視覺化配置介面和拖放元件庫",
+            "工作流引擎處理條件和審批流程",
+            "資料模型與外部系統API整合"
+        ],
+        "correct_answer_index": 0,
+        "correct_answer_letter": "A",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "No Code / Low Code的基本概念",
+        "concept": "技術架構元素",
+        "explanation": "No Code 與 Low Code 平台主要包含視覺化配置、工作流引擎、資料模型與API整合，不涉及專用硬體加速器或自訂晶片設計，這屬於硬體層面的技術。",
+        "number": 928,
+        "date": "2026-12-29"
+    },
+    {
+        "question": "在選擇 No Code 或 Low Code 平台時，下列哪項考量最適合用於無程式背景的業務團隊快速交付？",
+        "options": [
+            "選擇 Low Code 平台以支援複雜開發",
+            "使用程式編寫型平台以提高自訂性",
+            "採用 No Code 平台以降低技術門檻",
+            "挑選傳統軟體開發工具框架"
+        ],
+        "correct_answer_index": 2,
+        "correct_answer_letter": "C",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "No Code / Low Code的基本概念",
+        "concept": "平台選擇策略",
+        "explanation": "無程式背景的業務人員適合使用 No Code 平台，因其強調視覺化配置且降低技術門檻，能更快速實現業務需求的交付。",
+        "number": 929,
+        "date": "2026-12-29"
+    },
+    {
+        "question": "何者非 No Code / Low Code 開發平台常見的優勢？",
+        "options": [
+            "促進業務與技術團隊協作迭代",
+            "提供無限制的客製化與高度複雜邏輯支持",
+            "降低技術人員參與門檻與成本",
+            "顯著縮短應用開發與上市時間"
+        ],
+        "correct_answer_index": 1,
+        "correct_answer_letter": "B",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "No Code / Low Code的優勢與限制",
+        "concept": "優勢限制比較",
+        "explanation": "No Code / Low Code 平台在客製化與複雜邏輯處理上有明顯限制，並非提供無限制的高度客製化，這是其主要限制之一。",
+        "number": 930,
+        "date": "2026-12-29"
+    },
+    {
+        "question": "在使用 No Code / Low Code 平台時，以下哪種場景較不適合採用？",
+        "options": [
+            "簡單審批流程或部門內部工具開發",
+            "大規模高併發的核心系統與複雜演算法應用",
+            "快速建立原型與驗證業務流程",
+            "基礎資料管理與表單自動化"
+        ],
+        "correct_answer_index": 1,
+        "correct_answer_letter": "B",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "No Code / Low Code的優勢與限制",
+        "concept": "適用場景判斷",
+        "explanation": "大規模高併發及複雜演算法需求往往超出 No Code / Low Code 平台的能力範圍，適合傳統深度開發方法。",
+        "number": 931,
+        "date": "2026-12-29"
+    },
+    {
+        "question": "生成式AI風險管理中，何者屬於倫理與治理層面的重要措施？",
+        "options": [
+            "在訓練階段加入安全防護技術",
+            "透明度與可追溯性的內容審計機制",
+            "即時監控模型輸出異常指標",
+            "沙盒隔離與API存取控制"
+        ],
+        "correct_answer_index": 1,
+        "correct_answer_letter": "B",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "生成式AI風險管理",
+        "concept": "倫理治理措施",
+        "explanation": "倫理與治理層面重視透明度與可追溯性的機制，確保內容來源可審計與追蹤，是保障責任與問責的重要手段。",
+        "number": 932,
+        "date": "2026-12-29"
+    },
+    {
+        "question": "哪項敘述錯誤地反映了 No Code / Low Code 平台的限制？",
+        "options": [
+            "高流量應用上可能會遇到效能瓶頸",
+            "整合第三方系統時常需要些微程式碼輔助",
+            "平台代碼完全開放，無平台綁定風險",
+            "平台客製化能力有限，難以滿足所有特殊需求"
+        ],
+        "correct_answer_index": 2,
+        "correct_answer_letter": "C",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "No Code / Low Code的優勢與限制",
+        "concept": "限制辨識",
+        "explanation": "大多數 No Code / Low Code 平台存在平台綁定風險，因為代碼並非完全開放，這是其限制之一，選項C陳述錯誤。",
+        "number": 933,
+        "date": "2026-12-29"
+    },
+    {
+        "question": "生成式AI風險治理中，何種做法能有效降低模型被惡意利用的風險？",
+        "options": [
+            "限制模型只接觸核准且可信的資料來源",
+            "移除所有使用者身份驗證機制增加易用性",
+            "提高模型訓練速度以加速部署",
+            "放寬API使用限制提升使用率"
+        ],
+        "correct_answer_index": 0,
+        "correct_answer_letter": "A",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "生成式AI風險管理",
+        "concept": "資料治理",
+        "explanation": "透過限制模型僅使用可信和核准的資料來源，有助避免資料污染、竄改及減少模型惡意利用風險。",
+        "number": 934,
+        "date": "2026-12-29"
+    },
+    {
+        "question": "針對 No Code / Low Code 平台，以下哪項敘述最能說明其企業導入應特別注意的風險？",
+        "options": [
+            "無法支援任何第三方系統連接",
+            "必須配合大量自訂程式碼才能上線",
+            "易導致影子IT問題，影響資料安全與維護",
+            "其平台資安風險較傳統開發低到可忽略"
+        ],
+        "correct_answer_index": 2,
+        "correct_answer_letter": "C",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "No Code / Low Code的優勢與限制",
+        "concept": "企業導入風險",
+        "explanation": "No Code / Low Code 平台容易產生非正式使用的廢影子IT系統，若缺乏權限與治理管控，會影響資料安全與系統維護。",
+        "number": 935,
+        "date": "2026-12-29"
     }
 ]

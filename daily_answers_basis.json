@@ -23745,5 +23745,175 @@
         "explanation": "變分自編碼器是生成模型，利用編碼器和解碼器架構學習資料的潛在分布，能生成與原始資料相似的新數據。",
         "number": 1391,
         "date": "2026-12-28"
+    },
+    {
+        "question": "以下哪一項最準確地描述了人工智慧（AI）的定義？",
+        "options": [
+            "C. 擁有自我意識的機器系統",
+            "D. 透過硬體操控實現自動化的軟體",
+            "B. 使機器能模擬人類智能行為的技術",
+            "A. 使用演算法進行數據分析的系統"
+        ],
+        "correct_answer_index": 2,
+        "correct_answer_letter": "C",
+        "topic": "人工智慧基礎",
+        "subtopic": "AI 的定義與分類",
+        "concept": "人工智慧基本定義",
+        "explanation": "人工智慧是指使機器能模仿、模擬人類的認知功能或智能行為，而非僅僅進行數據分析或硬體自動化。",
+        "number": 1392,
+        "date": "2026-12-30"
+    },
+    {
+        "question": "在人工智慧的分類中，哪一類別強調機器學習從資料中自行發現規律？",
+        "options": [
+            "B. 強化學習",
+            "C. 非監督學習",
+            "D. 遺傳演算法",
+            "A. 監督學習"
+        ],
+        "correct_answer_index": 1,
+        "correct_answer_letter": "B",
+        "topic": "人工智慧基礎",
+        "subtopic": "AI 的定義與分類",
+        "concept": "AI分類與學習類型",
+        "explanation": "非監督學習強調機器從未標記的資料中挖掘內在結構與模式，與監督學習需要標記資料不同。",
+        "number": 1393,
+        "date": "2026-12-30"
+    },
+    {
+        "question": "以下哪項敘述最準確反映AI治理的核心目的？",
+        "options": [
+            "D. 將AI技術全面開放以促進自由競爭",
+            "B. 建立負責任的AI使用與管理框架",
+            "C. 強制所有企業使用相同AI模型",
+            "A. 限制AI技術的所有創新以防風險"
+        ],
+        "correct_answer_index": 1,
+        "correct_answer_letter": "B",
+        "topic": "人工智慧基礎",
+        "subtopic": "AI 治理概念",
+        "concept": "AI治理框架",
+        "explanation": "AI治理旨在制定規範和政策，確保AI系統的安全、公平與透明，促進負責任地開發和使用。",
+        "number": 1394,
+        "date": "2026-12-30"
+    },
+    {
+        "question": "在實務情境中，企業實施AI治理最重要的步驟是哪一項？",
+        "options": [
+            "A. 自動化全部決策流程",
+            "C. 將AI系統獨立於業務流程外",
+            "D. 使用人工智能取代所有人力管理",
+            "B. 定期評估AI模型的風險與偏見"
+        ],
+        "correct_answer_index": 3,
+        "correct_answer_letter": "D",
+        "topic": "人工智慧基礎",
+        "subtopic": "AI 治理概念",
+        "concept": "風險管理",
+        "explanation": "定期檢視AI模型是否存在不公平或偏見，並及時調整，是確保符合倫理與法律規範的重要措施。",
+        "number": 1395,
+        "date": "2026-12-30"
+    },
+    {
+        "question": "下列何者不屬於人工智慧治理中經常強調的議題？",
+        "options": [
+            "C. AI系統無限擴展性能",
+            "D. 防止算法歧視",
+            "B. 模型透明性與可解釋性",
+            "A. 資料隱私保護"
+        ],
+        "correct_answer_index": 0,
+        "correct_answer_letter": "A",
+        "topic": "人工智慧基礎",
+        "subtopic": "AI 治理概念",
+        "concept": "AI倫理與法規",
+        "explanation": "AI治理重點包括隱私保護、模型透明與避免歧視等，無限擴展性能則屬技術性能考量，不是治理核心。",
+        "number": 1396,
+        "date": "2026-12-30"
+    },
+    {
+        "question": "資料來源中，下列哪一項最屬於結構化資料？",
+        "options": [
+            "B. 社群媒體上的影音內容",
+            "C. 電子郵件文本",
+            "A. 企業客戶資料庫中的交易記錄",
+            "D. 感測器拍攝的影像檔"
+        ],
+        "correct_answer_index": 2,
+        "correct_answer_letter": "C",
+        "topic": "人工智慧基礎",
+        "subtopic": "資料基本概念與來源",
+        "concept": "資料類型",
+        "explanation": "結構化資料指經過整理、格式化的資料，如關聯式數據庫的交易記錄，方便機器直接讀取分析。",
+        "number": 1397,
+        "date": "2026-12-30"
+    },
+    {
+        "question": "當企業面臨來自不同系統的資料整合挑戰時，最常見的資料來源問題為何？",
+        "options": [
+            "B. 伺服器硬體性能不足",
+            "A. 資料格式不一致與缺失資料",
+            "C. 程式碼版本過舊無法執行",
+            "D. 使用者界面操作複雜"
+        ],
+        "correct_answer_index": 1,
+        "correct_answer_letter": "B",
+        "topic": "人工智慧基礎",
+        "subtopic": "資料基本概念與來源",
+        "concept": "資料整合問題",
+        "explanation": "不同系統的資料格式不一及缺漏資料是資料整合環節最大挑戰，影響後續分析與AI訓練。",
+        "number": 1398,
+        "date": "2026-12-30"
+    },
+    {
+        "question": "何者不是常見的資料來源類型？",
+        "options": [
+            "B. 社群媒體平台的用戶互動資料",
+            "C. 商業訂單系統的流水帳紀錄",
+            "A. 物聯網感測器收集的數據",
+            "D. 機器學習模型內部的參數"
+        ],
+        "correct_answer_index": 3,
+        "correct_answer_letter": "D",
+        "topic": "人工智慧基礎",
+        "subtopic": "資料基本概念與來源",
+        "concept": "資料來源分類",
+        "explanation": "機器學習模型內部的參數是模型本身的數據，不屬於原始資料來源類型。",
+        "number": 1399,
+        "date": "2026-12-30"
+    },
+    {
+        "question": "下列對於「資料基本概念」的敘述，何者為非？",
+        "options": [
+            "B. 非結構化資料須經過整理方能發揮價值",
+            "C. 資料來源多元可提升模型普適性",
+            "D. 資料品質直接影響分析結果的可靠性",
+            "A. 結構化資料皆可直接用於AI訓練且不需前處理"
+        ],
+        "correct_answer_index": 3,
+        "correct_answer_letter": "D",
+        "topic": "人工智慧基礎",
+        "subtopic": "資料基本概念與來源",
+        "concept": "資料性質",
+        "explanation": "即使是結構化資料，也往往需要清洗與轉換，才適合用於AI模型訓練，故A錯誤。",
+        "number": 1400,
+        "date": "2026-12-30"
+    },
+    {
+        "question": "AI治理中的監理沙盒（Regulatory Sandbox）主要目的是？",
+        "options": [
+            "A. 大規模推廣AI應用以快速獲利",
+            "B. 在受控環境中測試新技術與管理策略",
+            "C. 強制淘汰不符合標準的AI系統",
+            "D. 對所有AI數據實施加密保護"
+        ],
+        "correct_answer_index": 1,
+        "correct_answer_letter": "B",
+        "topic": "人工智慧基礎",
+        "subtopic": "AI 治理概念",
+        "concept": "監管實驗室",
+        "explanation": "監理沙盒允許在可控條件下實驗新的AI應用或規範，評估風險與效益，促進安全創新。",
+        "number": 1401,
+        "date": "2026-12-30"
     }
 ]

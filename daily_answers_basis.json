@@ -23915,5 +23915,175 @@
         "explanation": "監理沙盒允許在可控條件下實驗新的AI應用或規範，評估風險與效益，促進安全創新。",
         "number": 1401,
         "date": "2026-12-30"
+    },
+    {
+        "question": "在資料整理與分析流程中，以下哪一個步驟主要是將原始資料轉換為適合分析的格式？",
+        "options": [
+            "資料視覺化（Data Visualization）",
+            "資料探索分析（Exploratory Data Analysis）",
+            "資料清理（Data Cleaning）",
+            "資料擷取（Data Extraction）"
+        ],
+        "correct_answer_index": 2,
+        "correct_answer_letter": "C",
+        "topic": "資料處理與分析概念",
+        "subtopic": "資料整理與分析流程",
+        "concept": "資料前處理",
+        "explanation": "資料清理是將原始資料中錯誤、遺失或不一致的資料做修正或移除，使資料適合後續分析使用。",
+        "number": 1402,
+        "date": "2027-01-01"
+    },
+    {
+        "question": "企業在資料整理流程中使用ETL流程，ETL中『T』代表什麼？",
+        "options": [
+            "傳輸（Transport）",
+            "轉換（Transform）",
+            "轉錄（Transcribe）",
+            "測試（Test）"
+        ],
+        "correct_answer_index": 1,
+        "correct_answer_letter": "B",
+        "topic": "資料處理與分析概念",
+        "subtopic": "資料整理與分析流程",
+        "concept": "ETL流程",
+        "explanation": "ETL的三個步驟是抽取（Extract）、轉換（Transform），及載入（Load）。轉換是將資料格式或結構做調整。",
+        "number": 1403,
+        "date": "2027-01-01"
+    },
+    {
+        "question": "以下哪一項不是資料整理與分析流程中常見的資料清洗工作？",
+        "options": [
+            "處理缺失值",
+            "特徵工程",
+            "資料正規化",
+            "資料過度擬合"
+        ],
+        "correct_answer_index": 3,
+        "correct_answer_letter": "D",
+        "topic": "資料處理與分析概念",
+        "subtopic": "資料整理與分析流程",
+        "concept": "資料清理",
+        "explanation": "資料過度擬合是機器學習模型的問題，不屬於資料清洗的範疇。資料清洗主要是處理錯誤、缺值與噪音等。",
+        "number": 1404,
+        "date": "2027-01-01"
+    },
+    {
+        "question": "在資料隱私與安全的管理中，以下何者最佳描述「聯邦學習」的核心特點？",
+        "options": [
+            "將資料加密後再進行模型訓練",
+            "集中所有資料至中央伺服器進行訓練",
+            "利用虛擬私人網路（VPN）保護資料傳輸",
+            "讓各地端設備本地訓練模型，只共享模型參數"
+        ],
+        "correct_answer_index": 3,
+        "correct_answer_letter": "D",
+        "topic": "資料處理與分析概念",
+        "subtopic": "資料隱私與安全",
+        "concept": "聯邦學習",
+        "explanation": "聯邦學習是分散式學習，資料留在本地，僅傳送模型更新參數，降低資料外洩風險。",
+        "number": 1405,
+        "date": "2027-01-01"
+    },
+    {
+        "question": "下列哪一種措施最能有效防止資料在傳輸過程中被攔截或竄改？",
+        "options": [
+            "資料加密",
+            "資料正規化",
+            "數據去識別化",
+            "資料清洗"
+        ],
+        "correct_answer_index": 0,
+        "correct_answer_letter": "A",
+        "topic": "資料處理與分析概念",
+        "subtopic": "資料隱私與安全",
+        "concept": "資料加密",
+        "explanation": "資料加密透過演算法將資料轉為難以理解的格式，防止在傳輸中被不當存取或竄改。",
+        "number": 1406,
+        "date": "2027-01-01"
+    },
+    {
+        "question": "GDPR等資料隱私法規中強調的「資料最小化原則」是指？",
+        "options": [
+            "將資料透過匿名化方便利用",
+            "允許資料共享以提升分析效能",
+            "只收集達成目的所需的最低量資料",
+            "保存所有歷史資料以備查驗"
+        ],
+        "correct_answer_index": 2,
+        "correct_answer_letter": "C",
+        "topic": "資料處理與分析概念",
+        "subtopic": "資料隱私與安全",
+        "concept": "資料隱私",
+        "explanation": "資料最小化原則要求收集的資料限於完成特定目的所必需，防止過度收集造成隱私風險。",
+        "number": 1407,
+        "date": "2027-01-01"
+    },
+    {
+        "question": "機器學習中，監督學習的特點是什麼？",
+        "options": [
+            "模型從未標記資料中自行找出模式",
+            "模型根據獎勵和懲罰進行學習策略調整",
+            "模型利用隨機抽樣建立決策規則",
+            "模型從標記資料中學習輸入與輸出對應關係"
+        ],
+        "correct_answer_index": 3,
+        "correct_answer_letter": "D",
+        "topic": "機器學習概念",
+        "subtopic": "機器學習基本原理",
+        "concept": "監督學習",
+        "explanation": "監督學習需有標記資料，模型透過輸入-輸出對應關係，學習預測新資料的結果。",
+        "number": 1408,
+        "date": "2027-01-01"
+    },
+    {
+        "question": "在機器學習中，何者是用於防止模型過度擬合與控制模型複雜度的技術？",
+        "options": [
+            "批次正規化（Batch Normalization）",
+            "L1與L2正則化（Regularization）",
+            "選擇性激活（Selective Activation）",
+            "隨機森林（Random Forest）"
+        ],
+        "correct_answer_index": 1,
+        "correct_answer_letter": "B",
+        "topic": "機器學習概念",
+        "subtopic": "機器學習基本原理",
+        "concept": "正則化",
+        "explanation": "L1及L2正則化透過對權重參數加罰，控制模型複雜度，減少過度擬合風險。",
+        "number": 1409,
+        "date": "2027-01-01"
+    },
+    {
+        "question": "在一個房價預測問題中，常用來衡量誤差的損失函數是？",
+        "options": [
+            "對比損失（Contrastive Loss）",
+            "均方誤差（Mean Squared Error）",
+            "最大似然估計（Maximum Likelihood Estimation）",
+            "交叉熵損失（Cross-Entropy Loss）"
+        ],
+        "correct_answer_index": 1,
+        "correct_answer_letter": "B",
+        "topic": "機器學習概念",
+        "subtopic": "機器學習基本原理",
+        "concept": "損失函數",
+        "explanation": "均方誤差適用於回歸問題，衡量預測值與真實值之間誤差的平方平均。",
+        "number": 1410,
+        "date": "2027-01-01"
+    },
+    {
+        "question": "資料分析流程中，下列哪一項最不符合資料隱私與安全的最佳實踐？",
+        "options": [
+            "對敏感資料進行匿名化處理",
+            "進行資料加密以保護存儲資料",
+            "使用明文密碼保存資料系統",
+            "僅授權必要人員存取敏感資料"
+        ],
+        "correct_answer_index": 2,
+        "correct_answer_letter": "C",
+        "topic": "資料處理與分析概念",
+        "subtopic": "資料隱私與安全",
+        "concept": "資料安全",
+        "explanation": "明文密碼保存是高度風險行為，容易被竊取，應使用加密或哈希保護密碼。",
+        "number": 1411,
+        "date": "2027-01-01"
     }
 ]

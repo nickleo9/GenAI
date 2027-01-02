@@ -16063,5 +16063,175 @@
         "explanation": "工時節省與產能提升是衡量生成式 AI 導入成效的核心KPI，反映實際業務效率改變。使用者登入數和安裝速度等不直接反映企業效益。",
         "number": 945,
         "date": "2026-12-31"
+    },
+    {
+        "question": "生成式AI導入規劃中，哪一個步驟最先開始進行？",
+        "options": [
+            "部署完整模型於生產環境",
+            "進行公司內部的全員訓練",
+            "批量評估所有市場競爭對手",
+            "分析現有業務流程與資料狀況"
+        ],
+        "correct_answer_index": 3,
+        "correct_answer_letter": "D",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "生成式 AI 導入規劃",
+        "concept": "導入階段",
+        "explanation": "生成式AI導入的第一步是分析現有業務流程與資料狀況，了解現有環境和資源狀況，為後續規劃奠定基礎。部署模型、訓練員工及市場評估皆屬後續階段工作。",
+        "number": 946,
+        "date": "2027-01-02"
+    },
+    {
+        "question": "生成式AI導入規劃中，何者最能有效降低初期投入風險？",
+        "options": [
+            "先進行小規模試點 (PoC) 測試",
+            "避免內部員工介入風險管理流程",
+            "只採用開源不花費費用的模型",
+            "採用大規模企業範圍全面推行"
+        ],
+        "correct_answer_index": 0,
+        "correct_answer_letter": "A",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "生成式 AI 導入規劃",
+        "concept": "風險控管",
+        "explanation": "小規模試點（Proof of Concept）能在有限範圍內檢驗模型的有效性與問題，降低全面推廣的風險，是目前主流的最佳實踐策略。",
+        "number": 947,
+        "date": "2027-01-02"
+    },
+    {
+        "question": "針對生成式AI風險管理，下列何者為非？",
+        "options": [
+            "須防止資料外洩與提防資安攻擊",
+            "模型輸出偏誤與公平性無需特別關注",
+            "持續監控和事件通報能減少損害",
+            "治理與責任明確分配是首要任務"
+        ],
+        "correct_answer_index": 1,
+        "correct_answer_letter": "B",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "生成式 AI 風險管理",
+        "concept": "風險控制要點",
+        "explanation": "模型輸出偏誤與公平性是風險管理中的重要部分，尤其在關鍵應用場景中必須特別注意，忽視此點會導致不公平決策與法規風險。",
+        "number": 948,
+        "date": "2027-01-02"
+    },
+    {
+        "question": "下列描述哪一項最能體現生成式AI風險管理中「第三方與供應鏈風險」的核心？",
+        "options": [
+            "完全依賴雲端AI服務無需本地備援",
+            "強制要求所有訓練數據公開透明",
+            "避免少數供應商統一壟斷服務",
+            "允許外包代碼無限制調用系統"
+        ],
+        "correct_answer_index": 2,
+        "correct_answer_letter": "C",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "生成式 AI 風險管理",
+        "concept": "供應鏈風險",
+        "explanation": "避免過度依賴少數供應商，降低集中風險，是企業管理第三方供應鏈風險的重要策略，保障服務穩定性與資料安全。",
+        "number": 949,
+        "date": "2027-01-02"
+    },
+    {
+        "question": "在No Code / Low Code 開發中，下列何者正確區分兩者的基本差異？",
+        "options": [
+            "No Code 允許撰寫大量程式碼，Low Code 完全拖拉設定",
+            "No Code 主要為非技術人員設計，Low Code 增加程式碼彈性",
+            "Low Code 僅用於開源平台，No Code 使用付費平台",
+            "兩者皆完全不支援程式碼撰寫，只差介面風格"
+        ],
+        "correct_answer_index": 1,
+        "correct_answer_letter": "B",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "No Code / Low Code 的基本概念",
+        "concept": "基本定義",
+        "explanation": "No Code 完全無需程式碼，強調簡單拖拉，適合非技術人員。Low Code 則允許加入少量自訂程式碼，提供更高彈性與整合能力。",
+        "number": 950,
+        "date": "2027-01-02"
+    },
+    {
+        "question": "No Code / Low Code 平台的一大限制為何？",
+        "options": [
+            "開發速度普遍較慢，無法快速上線",
+            "客製化能力受限，難以滿足複雜需求",
+            "平台通常無法與任何外部資料源整合",
+            "所有平台皆強制開放底層程式碼"
+        ],
+        "correct_answer_index": 1,
+        "correct_answer_letter": "B",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "No Code / Low Code 的優勢與限制",
+        "concept": "限制",
+        "explanation": "No Code / Low Code 平台雖能快速建置，但客製化彈性有限，對複雜業務需求或高階架構整合通常無法完全滿足。",
+        "number": 951,
+        "date": "2027-01-02"
+    },
+    {
+        "question": "假設一家公司需要快速建置一個內部專案管理工具，不具程式背景的部門經理希望主導開發，何種方法較為合適？",
+        "options": [
+            "自行開發原始碼程式，最快達成需求",
+            "採用無程式碼 (No Code) 平台，符合技術門檻低",
+            "完全外包給技術開發商，不需參與內部操作",
+            "採用低程式碼 (Low Code) 平台，因為能完全避免程式撰寫"
+        ],
+        "correct_answer_index": 1,
+        "correct_answer_letter": "B",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "No Code / Low Code 的基本概念",
+        "concept": "情境判斷",
+        "explanation": "無程式碼平台專為非技術用戶設計，操作簡單且能快速完成專案，較適合不具程式背景的部門經理使用。",
+        "number": 952,
+        "date": "2027-01-02"
+    },
+    {
+        "question": "在生成式AI導入規劃過程中，何者不是重要的考量點？",
+        "options": [
+            "考慮數據安全與隱私保護機制",
+            "優先選擇技術領先但無商業驗證模型",
+            "明確設定導入目標及預期效益",
+            "建立持續監控及改進流程"
+        ],
+        "correct_answer_index": 1,
+        "correct_answer_letter": "B",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "生成式 AI 導入規劃",
+        "concept": "規劃優先順序",
+        "explanation": "優先選擇尚未驗證商業價值的技術領先模型風險高，導入規劃應以確保目標明確、數據安全與運維管理為主。",
+        "number": 953,
+        "date": "2027-01-02"
+    },
+    {
+        "question": "針對生成式AI風險管理，哪一種做法最能減少模型因錯誤資訊造成的風險？",
+        "options": [
+            "完全信賴模型自動生成結果無需人為介入",
+            "採用多來源資料混合訓練模型不做額外監控",
+            "實施上線前測試與人類監督機制",
+            "避免設定任何治理政策以加速上線"
+        ],
+        "correct_answer_index": 2,
+        "correct_answer_letter": "C",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "生成式 AI 風險管理",
+        "concept": "風險減緩策略",
+        "explanation": "上線前測試和人類監督是減少錯誤資訊影響的有效策略，確保輸出正確且符合法規要求。",
+        "number": 954,
+        "date": "2027-01-02"
+    },
+    {
+        "question": "哪種情境最適合採用 Low Code 平台？",
+        "options": [
+            "只倚賴免費且開源的工具開發小型網站",
+            "完全不需系統整合的簡單數據展示頁面",
+            "需要整合多個API並且有自訂邏輯複雜的企業內部系統",
+            "需快速開發無程式碼或模板套用的簡易表單系統"
+        ],
+        "correct_answer_index": 2,
+        "correct_answer_letter": "C",
+        "topic": "生成式AI應用與規劃",
+        "subtopic": "No Code / Low Code 的基本概念",
+        "concept": "情境判斷",
+        "explanation": "Low Code平台適合需要高度客製及多系統整合的複雜應用，能透過少量程式碼實現彈性控制。",
+        "number": 955,
+        "date": "2027-01-02"
     }
 ]
